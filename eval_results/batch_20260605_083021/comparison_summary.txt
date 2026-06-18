@@ -1,0 +1,9 @@
+QAT Batch Evaluation Summary
+============================
+Date: Fri Jun  5 08:30:22 AM CST 2026
+Models evaluated: 2
+
+--- A0_Baseline ---
+
+--- A5_Ours-ablation ---
+

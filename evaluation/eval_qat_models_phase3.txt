@@ -1,0 +1,21 @@
+# ==============================================================================
+# Phase 3 Evaluation Configuration
+# ==============================================================================
+# 格式: <model_path> <model_name> <num_samples>
+# 在 Phase 3 训练完成后，取消注释对应行即可评估
+# ==============================================================================
+
+# F1: Baseline (无 QAT)
+# output/phase3_full/F1_baseline/Qwen2.5-Math-7B_lora_r8a16_l8192_state_tactic_pairs_20000/fed_n=4_b=0/dirichlet/fedavg_i5_b1a16_None_lr2e-05/checkpoint-200 Baseline-FP32 64
+
+# F2: Naive 4-bit QAT (无 Idea)
+# output/phase3_full/F2_naive_4bit/Qwen2.5-Math-7B_lora_r8a16_l8192_state_tactic_pairs_20000_qat/fed_n=4_b=0/dirichlet/fedavg_i5_b1a16_None_lr2e-05/checkpoint-200 Naive-4bit-QAT 64
+
+# F3: FedQAT-Math (完整框架)
+# output/phase3_full/F3_ours/Qwen2.5-Math-7B_lora_r8a16_l8192_state_tactic_pairs_20000_qat/fed_n=4_b=0/dirichlet/fedavg_i5_b1a16_None_lr2e-05/checkpoint-200 FedQAT-Math-Ours 64
+
+# F4: FedQAT-Math-IID
+# output/phase3_full/F4_ours_iid/Qwen2.5-Math-7B_lora_r8a16_l8192_state_tactic_pairs_20000_qat/fed_n=4_b=0/iid/fedavg_i5_b1a16_None_lr2e-05/checkpoint-200 FedQAT-Math-IID 64
+
+# F5: FedQAT-FedAdam
+# output/phase3_full/F5_ours_fedadam/Qwen2.5-Math-7B_lora_r8a16_l8192_state_tactic_pairs_20000_qat/fed_n=4_b=0/dirichlet/fedadam_i5_b1a16_None_lr2e-05/checkpoint-200 FedQAT-Math-FedAdam 64

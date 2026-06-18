@@ -1,0 +1,33 @@
+info = "qat_evaluation_20260605_083021"
+
+[model]
+prover_model_id = "qwen7b-qat"
+prover_model_path = "output/expA_ablation/A5_full/Qwen2.5-Math-7B_lora_r8a16_l8192_state_tactic_pairs_10000_qat/fed_n=4_b=0/dirichlet_alpha=0.5/fedavg_i3_b1a16_None_lr2e-05/checkpoint-100"
+prover_model_params = { temperature = 1.5, max_tokens = 256, top_p = 0.9, logprobs = 1 }
+is_incontext = true
+template = 'qwen'
+use_retrieval = false
+
+[data]
+data_id = "minif2f_valid"
+data_path = "REAL-Prover/Realprover/data/minif2f_valid_fixed.jsonl"
+
+[search]
+num_samples = 64
+max_depth = 128
+max_calls = 1024
+max_retries = 64
+max_nodes = 1024
+abandon_if_contain = ["sorry", "admit", "apply?"]
+
+[beam_search_params]
+use_beam_search = true
+beam_width = 3
+
+[mcts_params]
+use_mcts_search = true
+sim_depth = 0
+c_puct = 10.0
+c_score = 1.0
+c_expansion_fail_penalty = 30.0
+max_root_expansion = 5

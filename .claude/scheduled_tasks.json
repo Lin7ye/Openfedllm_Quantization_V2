@@ -1,0 +1,15 @@
+{
+  "tasks": [
+    {
+      "id": "85b44a14",
+      "cron": "*/15 * * * *",
+      "prompt": "检查 V2 流水线 GPU 状态。如果 GPU 0-3 有空闲（<10GB）且我们的实验未完成，运行抢占脚本：cd /home/lingqing/tan/GrabGPU && nohup ./gg 47 48 <空闲GPU编号> 0.9 > /tmp/gg_grab.log 2>&1。同时报告当前实验进度（各实验的轮次和 loss）。",
+      "createdAt": 1780652291845,
+      "lastFiredAt": 1781147935981,
+      "recurring": true,
+      "createdBySessionId": "7d6bda0d-a3ac-4bf1-a218-4b54f4b7030a",
+      "createdByPid": 1383463,
+      "createdByProcStart": "57621390"
+    }
+  ]
+}

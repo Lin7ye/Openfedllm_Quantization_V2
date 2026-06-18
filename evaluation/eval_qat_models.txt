@@ -1,0 +1,19 @@
+# ==============================================================================
+# QAT Batch Evaluation Configuration
+# ==============================================================================
+# Format: <model_path> <model_name> <num_samples>
+#
+# Uncomment and modify paths to match your trained models.
+# ==============================================================================
+
+# Baseline (no QAT)
+# output/sft/Qwen2.5-Math-7B_lora_r8a16_l512_state_tactic_pairs_20000/fed_n=4_b=0/dirichlet/fedavg_i5_b4a4_None_lr2e-05/checkpoint-200 Baseline-FP32 64
+
+# QAT: 8-bit high, 4-bit mid/low, with curriculum
+# output/qat_sft/Qwen2.5-Math-7B_lora_r8a16_l512_state_tactic_pairs_20000_qat/fed_n=4_b=0/dirichlet/fedavg_i5_b4a4_None_lr2e-05/checkpoint-200 QAT-Curriculum-8-4-4 64
+
+# QAT: Fixed 4-bit (ablation)
+# output/qat_sft/Qwen2.5-Math-7B_lora_r8a16_l512_state_tactic_pairs_20000_qat/fed_n=4_b=0/dirichlet/fedavg_i5_b4a4_None_lr2e-05/checkpoint-200 QAT-Fixed-4bit 64
+
+# QAT: Without curriculum (ablation)
+# output/qat_sft/Qwen2.5-Math-7B_lora_r8a16_l512_state_tactic_pairs_20000_qat/fed_n=4_b=0/dirichlet/fedavg_i5_b4a4_None_lr2e-05/checkpoint-200 QAT-NoCurriculum 64

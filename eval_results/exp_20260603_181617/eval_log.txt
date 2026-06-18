@@ -1,0 +1,72 @@
+==========================================================================
+QAT Batch Evaluation
+==========================================================================
+Config: eval_results/exp_20260603_181617/eval_config.txt
+Results: eval_results/batch_20260605_083021
+==========================================================================
+
+>> Evaluating Model 1: A0_Baseline
+   Path: output/expA_ablation/A0_baseline/Qwen2.5-Math-7B_lora_r8a16_l8192_state_tactic_pairs_10000/fed_n=4_b=0/dirichlet_alpha=0.5/fedavg_i3_b1a16_None_lr2e-05/checkpoint-100
+   Samples: 64
+==========================================================================
+QAT Model Evaluation
+==========================================================================
+Model: output/expA_ablation/A0_baseline/Qwen2.5-Math-7B_lora_r8a16_l8192_state_tactic_pairs_10000/fed_n=4_b=0/dirichlet_alpha=0.5/fedavg_i3_b1a16_None_lr2e-05/checkpoint-100
+Num Samples: 64
+Output: eval_results/batch_20260605_083021/A0_Baseline
+==========================================================================
+[INFO] Generated config: eval_results/batch_20260605_083021/A0_Baseline/eval_config.toml
+[INFO] Starting REAL-Prover evaluation...
+Traceback (most recent call last):
+  File "/home/lingqing/tan/OpenFedLLM/REAL-Prover/Realprover/experiment/run.py", line 5, in <module>
+    import torch
+  File "/home/lingqing/anaconda3/envs/realprover/lib/python3.10/site-packages/torch/__init__.py", line 367, in <module>
+    from torch._C import *  # noqa: F403
+ImportError: /home/lingqing/anaconda3/envs/realprover/lib/python3.10/site-packages/torch/lib/../../nvidia/cusparse/lib/libcusparse.so.12: undefined symbol: __nvJitLinkComplete_12_4, version libnvJitLink.so.12
+==========================================================================
+Evaluation completed!
+Results saved to: eval_results/batch_20260605_083021/A0_Baseline
+==========================================================================
+
+>> Evaluating Model 2: A5_Ours-ablation
+   Path: output/expA_ablation/A5_full/Qwen2.5-Math-7B_lora_r8a16_l8192_state_tactic_pairs_10000_qat/fed_n=4_b=0/dirichlet_alpha=0.5/fedavg_i3_b1a16_None_lr2e-05/checkpoint-100
+   Samples: 64
+==========================================================================
+QAT Model Evaluation
+==========================================================================
+Model: output/expA_ablation/A5_full/Qwen2.5-Math-7B_lora_r8a16_l8192_state_tactic_pairs_10000_qat/fed_n=4_b=0/dirichlet_alpha=0.5/fedavg_i3_b1a16_None_lr2e-05/checkpoint-100
+Num Samples: 64
+Output: eval_results/batch_20260605_083021/A5_Ours-ablation
+==========================================================================
+[INFO] Generated config: eval_results/batch_20260605_083021/A5_Ours-ablation/eval_config.toml
+[INFO] Starting REAL-Prover evaluation...
+Traceback (most recent call last):
+  File "/home/lingqing/tan/OpenFedLLM/REAL-Prover/Realprover/experiment/run.py", line 5, in <module>
+    import torch
+  File "/home/lingqing/anaconda3/envs/realprover/lib/python3.10/site-packages/torch/__init__.py", line 367, in <module>
+    from torch._C import *  # noqa: F403
+ImportError: /home/lingqing/anaconda3/envs/realprover/lib/python3.10/site-packages/torch/lib/../../nvidia/cusparse/lib/libcusparse.so.12: undefined symbol: __nvJitLinkComplete_12_4, version libnvJitLink.so.12
+==========================================================================
+Evaluation completed!
+Results saved to: eval_results/batch_20260605_083021/A5_Ours-ablation
+==========================================================================
+
+==========================================================================
+Comparison Summary
+==========================================================================
+Models evaluated: 2
+
+QAT Batch Evaluation Summary
+============================
+Date: Fri Jun  5 08:30:22 AM CST 2026
+Models evaluated: 2
+
+--- A0_Baseline ---
+
+--- A5_Ours-ablation ---
+
+
+==========================================================================
+Batch evaluation completed!
+Summary: eval_results/batch_20260605_083021/comparison_summary.txt
+==========================================================================

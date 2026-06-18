@@ -1,0 +1,28 @@
+info = "A7_eval"
+[model]
+prover_model_id = "A7"
+prover_model_path = "output/v2_ablation/A7_full_v2/checkpoint-100"
+prover_model_params = { temperature = 1.5, max_tokens = 256, top_p = 0.9, logprobs = 1 }
+is_incontext = true
+template = 'qwen'
+use_retrieval = false
+[data]
+data_id = "minif2f_valid"
+data_path = "data/minif2f_valid_fixed.jsonl"
+[search]
+num_samples = 64
+max_depth = 128
+max_calls = 1024
+max_retries = 64
+max_nodes = 1024
+abandon_if_contain = ["sorry", "admit", "apply?"]
+[beam_search_params]
+use_beam_search = true
+beam_width = 3
+[mcts_params]
+use_mcts_search = true
+sim_depth = 0
+c_puct = 10.0
+c_score = 1.0
+c_expansion_fail_penalty = 30.0
+max_root_expansion = 5
